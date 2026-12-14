@@ -651,74 +651,74 @@ as.data.table(instance$archive)
 }
 #>        state          x1         x2           y        timestamp_xs
 #>       <char>       <num>      <num>       <num>              <POSc>
-#>  1: finished -6.21358293  0.2769503  -68.201348 2026-09-18 09:19:02
-#>  2: finished -2.62264757  4.2779729  -64.337761 2026-09-18 09:19:02
-#>  3: finished  6.84682656  3.2309502  -52.316468 2026-09-18 09:19:03
-#>  4: finished -1.96786549 -3.4438612   -5.940969 2026-09-18 09:19:03
-#>  5: finished -9.86571338  2.5243351 -161.313432 2026-09-18 09:19:03
-#>  6: finished  0.01208465  3.1304511  -31.534238 2026-09-18 09:19:03
-#>  7: finished -4.77998488  1.4299587  -55.592729 2026-09-18 09:19:03
-#>  8: finished  7.57503606  1.3830058  -40.291767 2026-09-18 09:19:03
-#>  9: finished  8.01326577 -2.8537699  -26.180748 2026-09-18 09:19:03
-#> 10: finished  5.39871055  2.9134685  -36.520343 2026-09-18 09:19:03
-#> 11: finished  4.82894640 -0.2106949   -5.783161 2026-09-18 09:19:03
-#> 12: finished  2.92831418 -0.4491262    2.631276 2026-09-18 09:19:03
-#> 13: finished -2.48881904  1.6091926  -31.394153 2026-09-18 09:19:03
-#> 14: finished  2.11332211  1.0427817   -6.356925 2026-09-18 09:19:03
-#> 15: finished  0.87403046  4.3072392  -44.663553 2026-09-18 09:19:03
-#> 16: finished -5.88500581 -0.9916228  -56.206896 2026-09-18 09:19:03
-#> 17: finished  4.08136954  3.9785972  -43.032918 2026-09-18 09:19:03
-#> 18: finished -7.80489880 -3.6260806  -86.528017 2026-09-18 09:19:03
-#> 19: finished -9.37102033 -3.4632716 -119.514724 2026-09-18 09:19:03
-#> 20: finished  5.22167868  0.7561287  -14.487716 2026-09-18 09:19:03
+#>  1: finished -6.21358293  0.2769503  -68.201348 2026-12-14 10:23:51
+#>  2: finished -2.62264757  4.2779729  -64.337761 2026-12-14 10:23:51
+#>  3: finished  6.84682656  3.2309502  -52.316468 2026-12-14 10:23:51
+#>  4: finished -1.96786549 -3.4438612   -5.940969 2026-12-14 10:23:51
+#>  5: finished -9.86571338  2.5243351 -161.313432 2026-12-14 10:23:51
+#>  6: finished  0.01208465  3.1304511  -31.534238 2026-12-14 10:23:51
+#>  7: finished -4.77998488  1.4299587  -55.592729 2026-12-14 10:23:52
+#>  8: finished  7.57503606  1.3830058  -40.291767 2026-12-14 10:23:52
+#>  9: finished  8.01326577 -2.8537699  -26.180748 2026-12-14 10:23:52
+#> 10: finished  5.39871055  2.9134685  -36.520343 2026-12-14 10:23:52
+#> 11: finished  4.82894640 -0.2106949   -5.783161 2026-12-14 10:23:52
+#> 12: finished  2.92831418 -0.4491262    2.631276 2026-12-14 10:23:52
+#> 13: finished -2.48881904  1.6091926  -31.394153 2026-12-14 10:23:52
+#> 14: finished  2.11332211  1.0427817   -6.356925 2026-12-14 10:23:52
+#> 15: finished  0.87403046  4.3072392  -44.663553 2026-12-14 10:23:52
+#> 16: finished -5.88500581 -0.9916228  -56.206896 2026-12-14 10:23:52
+#> 17: finished  4.08136954  3.9785972  -43.032918 2026-12-14 10:23:52
+#> 18: finished -7.80489880 -3.6260806  -86.528017 2026-12-14 10:23:52
+#> 19: finished -9.37102033 -3.4632716 -119.514724 2026-12-14 10:23:52
+#> 20: finished  5.22167868  0.7561287  -14.487716 2026-12-14 10:23:52
 #>        state          x1         x2           y        timestamp_xs
 #>       <char>       <num>      <num>       <num>              <POSc>
 #>                                      worker_id        timestamp_ys
 #>                                         <char>              <POSc>
-#>  1: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:02
-#>  2: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:02
-#>  3: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#>  4: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#>  5: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#>  6: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#>  7: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#>  8: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#>  9: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#> 10: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#> 11: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#> 12: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#> 13: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#> 14: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#> 15: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#> 16: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#> 17: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#> 18: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#> 19: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
-#> 20: artsycraftsy_easteuropeanshepherd_7ae71a03 2026-09-18 09:19:03
+#>  1: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:51
+#>  2: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:51
+#>  3: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:51
+#>  4: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:51
+#>  5: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:51
+#>  6: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#>  7: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#>  8: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#>  9: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#> 10: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#> 11: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#> 12: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#> 13: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#> 14: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#> 15: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#> 16: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#> 17: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#> 18: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#> 19: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
+#> 20: artsycraftsy_easteuropeanshepherd_c9a45b23 2026-12-14 10:23:52
 #>                                      worker_id        timestamp_ys
 #>                                         <char>              <POSc>
 #>                                     keys x_domain_x1 x_domain_x2
 #>                                   <char>       <num>       <num>
-#>  1: c1e501e2-9dfb-495f-aa18-37c8d9a3e923 -6.21358293   0.2769503
-#>  2: a600f333-8563-4b20-8b92-c4f7cb5858fc -2.62264757   4.2779729
-#>  3: 024e62ab-9f06-4692-8161-2d9595df6dde  6.84682656   3.2309502
-#>  4: 0e442032-88c3-483e-99bd-81881b59c419 -1.96786549  -3.4438612
-#>  5: 546baac8-82d9-4cfd-b12c-c0b066a643ac -9.86571338   2.5243351
-#>  6: 7675ba70-2d4a-4bf5-bad1-9d61d0336099  0.01208465   3.1304511
-#>  7: 3d897b57-e5e7-404c-9548-f8c190fbff66 -4.77998488   1.4299587
-#>  8: ae513452-8de4-428f-99a9-8dbcde55fc0a  7.57503606   1.3830058
-#>  9: 855b8ee8-0c11-41e8-bf48-e8437149c9bb  8.01326577  -2.8537699
-#> 10: b5879775-2574-4f18-9de7-d2d2058f59b3  5.39871055   2.9134685
-#> 11: 9798502e-b654-4e71-86ab-655ee69b1f2d  4.82894640  -0.2106949
-#> 12: e4bb9f37-d7a2-4a02-b9a3-4ee0515c53db  2.92831418  -0.4491262
-#> 13: ae76729f-87fb-494b-b269-dafe0cfc3e37 -2.48881904   1.6091926
-#> 14: b1c5ed58-ae5b-4f14-944f-305686a73dfc  2.11332211   1.0427817
-#> 15: 9b737eec-90b8-4fb0-b25a-6608020e4780  0.87403046   4.3072392
-#> 16: eb4b8630-9cc0-4eb4-a930-020a147d072a -5.88500581  -0.9916228
-#> 17: 54de1bb8-1204-49bd-bb50-bc6618e9f8d7  4.08136954   3.9785972
-#> 18: 5ae417c7-6644-4d57-bb6b-9411710eca92 -7.80489880  -3.6260806
-#> 19: 2ff9bc0e-a4e0-4d9a-ac65-b37b09a250e5 -9.37102033  -3.4632716
-#> 20: 88ed2f8d-4f98-4878-aaec-2362b3484ab6  5.22167868   0.7561287
+#>  1: 11f8349c-e400-4c9f-b51e-f72bddd7e6eb -6.21358293   0.2769503
+#>  2: b9886b9a-f9e8-4b4d-81cc-060b79424586 -2.62264757   4.2779729
+#>  3: 4cd24d93-c0f0-4bbd-967e-2c38c4c92e4e  6.84682656   3.2309502
+#>  4: d4d4f838-ca74-41e0-af05-e324215551cb -1.96786549  -3.4438612
+#>  5: 97051de6-3c46-47e9-8e4c-a5dfbe937c6d -9.86571338   2.5243351
+#>  6: 11757503-5ea3-40fb-9ce0-ab13962ee661  0.01208465   3.1304511
+#>  7: 74bc5089-d9d2-4f9d-bf41-a6310ea23d01 -4.77998488   1.4299587
+#>  8: 555ce3d2-b574-4aed-ae33-c66038d404b7  7.57503606   1.3830058
+#>  9: 30b9bd9e-d250-40ec-8521-1e1cb71527cb  8.01326577  -2.8537699
+#> 10: 14a79b8f-5474-4491-a608-30db10e07da6  5.39871055   2.9134685
+#> 11: a9b43516-92ec-4bda-93f6-9093908a1b2c  4.82894640  -0.2106949
+#> 12: d7641a58-fea2-4503-bfb3-a1046a69f43c  2.92831418  -0.4491262
+#> 13: 61475688-1436-4a34-bf4a-62e225b38e57 -2.48881904   1.6091926
+#> 14: 860ce361-2d3a-444c-a604-317022d37a89  2.11332211   1.0427817
+#> 15: 920e0405-2d98-4c1f-9316-be573f837344  0.87403046   4.3072392
+#> 16: c1de3442-0e37-4641-ae6c-594c0f7144f2 -5.88500581  -0.9916228
+#> 17: c2e0bad1-2ba4-44f7-b080-97c2dfe35d78  4.08136954   3.9785972
+#> 18: 72d80d31-db34-453c-a3ff-5f5ec6cabae3 -7.80489880  -3.6260806
+#> 19: fee74b85-760e-403b-a912-99f2248ff2e4 -9.37102033  -3.4632716
+#> 20: 8d1e4525-aaac-40b9-899b-49e95f0bcd24  5.22167868   0.7561287
 #>                                     keys x_domain_x1 x_domain_x2
 #>                                   <char>       <num>       <num>
 ```

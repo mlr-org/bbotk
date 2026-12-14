@@ -2,6 +2,12 @@
 
 ## bbotk (development version)
 
+- fix: `TerminatorStagnation` and `TerminatorStagnationHypervolume` now
+  only use the finished points of an `ArchiveAsync`. Queued and running
+  points without target values made `$is_terminated()` return `NA`,
+  which crashed the workers and `$optimize()`
+  ([\#392](https://github.com/mlr-org/bbotk/issues/392)).
+
 ## bbotk 1.13.1
 
 CRAN release: 2026-09-17

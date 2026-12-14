@@ -150,14 +150,14 @@ as.data.table(instance$archive)
 }
 #>       state    x1    x2     y        timestamp_xs
 #>      <char> <num> <num> <num>              <POSc>
-#> 1: finished     0     0    -3 2026-09-18 09:19:18
-#> 2: finished     1     1    -7 2026-09-18 09:19:18
+#> 1: finished     0     0    -3 2026-12-14 10:24:06
+#> 2: finished     1     1    -7 2026-12-14 10:24:06
 #>                             worker_id        timestamp_ys
 #>                                <char>              <POSc>
-#> 1: terrorstricken_prairiedog_8bab7f34 2026-09-18 09:19:19
-#> 2: terrorstricken_prairiedog_8bab7f34 2026-09-18 09:19:19
+#> 1: terrorstricken_prairiedog_a7133d35 2026-12-14 10:24:07
+#> 2: terrorstricken_prairiedog_a7133d35 2026-12-14 10:24:07
 #>                                    keys x_domain_x1 x_domain_x2
 #>                                  <char>       <num>       <num>
-#> 1: 1b8973d9-ac39-4785-8cb0-2a4c002dfe5c           0           0
-#> 2: 24173986-5ed3-440a-bc29-2a94077cc741           1           1
+#> 1: faca8899-809a-4134-b507-15f154195586           0           0
+#> 2: 8f93846c-d6da-4e88-8efa-d79d35195173           1           1
 ```
